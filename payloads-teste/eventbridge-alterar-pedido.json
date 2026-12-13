@@ -1,0 +1,7 @@
+{
+  "pedidoId": "apiP001-teste",
+  "novosItens": [
+    { "sku": "PROD-ALTERADO-1", "qtd": 1 },
+    { "sku": "PROD-ALTERADO-2", "qtd": 99 }
+  ]
+}

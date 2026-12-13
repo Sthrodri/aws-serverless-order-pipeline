@@ -1,0 +1,14 @@
+{
+  "pedidoId": "lab001-teste",
+  "clienteId": "clienteXYZ-teste",
+  "itens": [
+    {
+      "produto": "Caneta Azul",
+      "quantidade": 10
+    },
+    {
+      "produto": "Caderno Universitário",
+      "quantidade": 2
+    }
+  ]
+}
